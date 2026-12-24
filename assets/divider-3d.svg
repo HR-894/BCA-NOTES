@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="26" viewBox="0 0 1200 26" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="dgrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#34d399" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1"/>
+      <stop offset="78%" stop-color="#a78bfa" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="dg" x="-20%" y="-80%" width="140%" height="260%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <line x1="20" y1="13" x2="1180" y2="13" stroke="url(#dgrad)" stroke-width="2" stroke-linecap="round"/>
+  <rect x="460" y="10" width="280" height="6" rx="3" fill="url(#dgrad)" opacity="0.35" filter="url(#dg)"/>
+  <circle r="3.6" cy="13" cx="20" fill="#e0f2fe" filter="url(#dg)">
+    <animate attributeName="cx" values="60;1140;60" dur="5.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/>
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="5.6s" repeatCount="indefinite"/>
+  </circle>
+</svg>
