@@ -63,7 +63,7 @@
   <tr>
     <td width="33%" valign="top">
       <h4>🟢 <a href="./SEM-1/">Semester 1</a> <sub>LIVE</sub></h4>
-      <p>Active upload phase — C Programming, Communication Skills (<code>PEL100</code>), and more coming soon.</p>
+      <p>Active upload phase — C Programming, Fundamentals of IT (<code>CAP1007</code>), Communication Skills (<code>PEL100</code>), and more coming soon.</p>
       <a href="./SEM-1/"><b>Explore SEM-1 →</b></a>
     </td>
     <td width="33%" valign="top">

@@ -74,6 +74,6 @@ COMMUNICATION-SKILLS-ESSENTIALS/
 
 **Speak clearly. Listen actively. Present confidently.**
 
-⬅️ [Back to SEM-1](../README.md) &nbsp;·&nbsp; [← C-PROGRAMMING](../C-PROGRAMMING/)
+⬅️ [Back to SEM-1](../README.md) &nbsp;·&nbsp; [← C-PROGRAMMING](../C-PROGRAMMING/) &nbsp;·&nbsp; [FIT →](../FUNDAMENTALS%20OF%20INFORMATION%20TECHNOLOGY/)
 
 </div>
