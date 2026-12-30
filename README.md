@@ -218,6 +218,8 @@ GitHub's built-in web PDF viewer has a **~20–25 MB / render-timeout limit** fo
 
 <br />
 
-**Maintained by [HR-894](https://github.com/HR-894/BCA-NOTES)**
+**Maintained by Himanshu Raj ([HR-894](https://github.com/HR-894))**
+
+[🌐 Portfolio](https://portfolio-hr-894.vercel.app) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/HR-894) &nbsp;·&nbsp; [💼 LinkedIn](https://linkedin.com/in/hr894) &nbsp;·&nbsp; [𝕏 X](https://x.com/HR_894) &nbsp;·&nbsp; [▶️ YouTube](https://youtube.com/@H.R_894)
 
 </div>
