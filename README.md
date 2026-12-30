@@ -4,25 +4,27 @@
 
 # 🎓 BCA-NOTES
 
-**A living, semester-by-semester study vault for Bachelor of Computer Applications (BCA).**  
-*Notes, unit PDFs, practical lab records, and standalone source code — growing continuously as each semester unfolds.*
+**A living, semester-by-semester study vault for Bachelor of Computer Applications (`P124::BCA · 2026–2029`).**  
+*Notes, unit PDFs, practical lab records, and standalone source code — aligned with the official 6-semester, 124/126-credit curriculum.*
 
 <br />
 
-[![Current Semester](https://img.shields.io/badge/Current-SEM--1%20(Uploading)-10B981?style=for-the-badge)](./SEM-1/)
-[![Program](https://img.shields.io/badge/Degree-BCA%20%C2%B7%206%20Semesters-38BDF8?style=for-the-badge)](#semester-roadmap)
+[![Current Semester](https://img.shields.io/badge/Current-SEM--1%20(LIVE)-10B981?style=for-the-badge)](./SEM-1/)
+[![Program](https://img.shields.io/badge/Program-P124%3A%3ABCA%20(2026--2029)-38BDF8?style=for-the-badge)](#semester-roadmap)
+[![Credits](https://img.shields.io/badge/Credits-124%20%2F%20126%20(6%20Semesters)-6366F1?style=for-the-badge)](./BCA%20syllabus%202026%20to%202029.pdf)
 [![Last Commit](https://img.shields.io/github/last-commit/HR-894/BCA-NOTES?style=for-the-badge&color=8B5CF6&label=Updated)](https://github.com/HR-894/BCA-NOTES/commits/main)
 [![Repo Size](https://img.shields.io/github/repo-size/HR-894/BCA-NOTES?style=for-the-badge&color=F472B6&label=Size)](https://github.com/HR-894/BCA-NOTES)
 [![Stars](https://img.shields.io/github/stars/HR-894/BCA-NOTES?style=for-the-badge&color=F59E0B)](https://github.com/HR-894/BCA-NOTES/stargazers)
 
 <br />
 
-[**🚀 Jump to SEM-1**](./SEM-1/) &nbsp;·&nbsp; [**🗺️ 3D Roadmap**](#semester-roadmap) &nbsp;·&nbsp; [**📖 What's Inside**](#what-youll-find-here) &nbsp;·&nbsp; [**⚡ Quick Start**](#quick-start)
+[**🚀 Jump to SEM-1**](./SEM-1/) &nbsp;·&nbsp; [**📄 Official Syllabus PDF**](./BCA%20syllabus%202026%20to%202029.pdf) &nbsp;·&nbsp; [**🗺️ 3D Roadmap**](#semester-roadmap) &nbsp;·&nbsp; [**📖 What's Inside**](#what-youll-find-here) &nbsp;·&nbsp; [**⚡ Quick Start**](#quick-start)
 
 </div>
 
 <p align="center"><img src="./assets/divider-3d.svg" alt="" width="100%" /></p>
 
+<a id="what-youll-find-here"></a>
 ## 💡 What You'll Find Here
 
 <table>
@@ -37,66 +39,81 @@
     </td>
     <td width="33%" align="center" valign="top">
       <h3>🧭 Guided Learning</h3>
-      <p>Every folder has its own visual <code>README.md</code> with study order, flowcharts, and direct links to every file.</p>
+      <p>Every semester and subject folder has its own visual <code>README.md</code> with study order, flowcharts, and direct links.</p>
     </td>
   </tr>
 </table>
 
 <p align="center"><img src="./assets/divider-3d.svg" alt="" width="100%" /></p>
 
-## 🟢 Currently Active — Semester 1
-
-> **Actively updating!** More subjects, notes, assignments, and PDFs are continuously being uploaded to **`SEM-1/`**.
-
-<p align="center"><img src="./assets/divider-3d.svg" alt="" width="100%" /></p>
-
-<a id="semester-roadmap"></a>
-## 🗺️ 3D Semester Roadmap
+## 🟢 Currently Active — Semester 1 (`Term 1 · P124-1-2026 · 20 Credits`)
 
 <div align="center">
-  <img src="./assets/bca-3d-roadmap.svg" alt="6-Semester 3D isometric learning journey roadmap" width="100%" />
+  <img src="./assets/sem-1/sem-1-overview.svg" alt="Semester 1 — 5-Subject 3D Overview" width="100%" />
 </div>
 
 <br />
 
+> **Actively updating!** Notes, practicals, and course PDFs for all 5 exam-based subjects are maintained in [**`SEM-1/`**](./SEM-1/). **Programme Orientation-I (`CAP101M`, 2.0 Credits)** has no exams or traditional theory learning (CA, hackathon, CV, portfolio &amp; project-only), so it has no notes folder.
+
+| Course Code | Course Title | Credits | Folder |
+| :---: | :--- | :---: | :--- |
+| `CAP1008` | **C Programming** | 4.0 | [Open `C-PROGRAMMING/` →](./SEM-1/C-PROGRAMMING/) |
+| `CAP1007` | **Fundamentals of Information Technology** | 4.0 | [Open `FUNDAMENTALS OF INFORMATION TECHNOLOGY/` →](./SEM-1/FUNDAMENTALS%20OF%20INFORMATION%20TECHNOLOGY/) |
+| `MTH136` | **Discrete Structures** | 4.0 | [Open `DISCRETE STRUCTURES/` →](./SEM-1/DISCRETE%20STRUCTURES/) |
+| `CHE110` | **Environmental Studies** | 2.0 | [Open `ENVIRONMENTAL STUDIES/` →](./SEM-1/ENVIRONMENTAL%20STUDIES/) |
+| `PEL100` | **Communication Skills Essentials** | 4.0 | [Open `COMMUNICATION-SKILLS-ESSENTIALS/` →](./SEM-1/COMMUNICATION-SKILLS-ESSENTIALS/) |
+| `CAP101M` | **Programme Orientation-I** | 2.0 | *No notes folder — CA, hackathon, CV, portfolio &amp; project-only (no exams)* |
+
+<p align="center"><img src="./assets/divider-3d.svg" alt="" width="100%" /></p>
+
+<a id="semester-roadmap"></a>
+## 🗺️ Official `P124::BCA` 3D Semester Roadmap (2026–2029)
+
+<div align="center">
+  <img src="./assets/bca-3d-roadmap.svg" alt="P124::BCA 6-Semester 3D isometric learning journey roadmap" width="100%" />
+</div>
+
+<br />
+
+> **Official Curriculum:** Program **`P124::BCA`** · **2026–2029** · **6 Semesters** · **124 / 126 Credits** (Path A / Path B). Download the full university structure in [**BCA syllabus 2026 to 2029.pdf**](./BCA%20syllabus%202026%20to%202029.pdf).
+
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🟢 <a href="./SEM-1/">Semester 1</a> <sub>LIVE</sub></h4>
-      <p>Active upload phase — C Programming, Fundamentals of IT (<code>CAP1007</code>), Communication Skills (<code>PEL100</code>), and more coming soon.</p>
+      <h4>🟢 <a href="./SEM-1/">Semester 1</a> <sub>LIVE · 20 CR</sub></h4>
+      <p><b>Term 1 (<code>P124-1-2026</code>):</b> C Programming (<code>CAP1008</code>), Fundamentals of IT (<code>CAP1007</code>), Discrete Structures (<code>MTH136</code>), Environmental Studies (<code>CHE110</code>), Communication Skills Essentials (<code>PEL100</code>); Programme Orientation-I (<code>CAP101M</code> — CA/portfolio-only, no notes).</p>
       <a href="./SEM-1/"><b>Explore SEM-1 →</b></a>
     </td>
     <td width="33%" valign="top">
-      <h4>🔵 <a href="./SEM-2/">Semester 2</a> <sub>PLANNED</sub></h4>
-      <p>Suggested focus: Data Structures, DBMS, Web Technologies &amp; Discrete Mathematics.</p>
-      <a href="./SEM-2/"><b>View Roadmap →</b></a>
+      <h4>🔵 <a href="./SEM-2/">Semester 2</a> <sub>TERM 2 · 20 CR</sub></h4>
+      <p><b>Term 2 (<code>P124-2-2026</code>):</b> C++ Programming (<code>CAP1009</code>), Computer Networks (<code>CAP1010</code>), DBMS (<code>CAP1011</code>), Python Programming (<code>CAP263</code>), Language Elective 1 basket; Human Values &amp; Program Orientation-II (<code>CAP102M</code> — CA/portfolio-only, no notes).</p>
+      <a href="./SEM-2/"><b>View SEM-2 →</b></a>
     </td>
     <td width="33%" valign="top">
-      <h4>🔵 <a href="./SEM-3/">Semester 3</a> <sub>PLANNED</sub></h4>
-      <p>Suggested focus: OOP (C++), Operating Systems, Computer Networks &amp; Statistics.</p>
-      <a href="./SEM-3/"><b>View Roadmap →</b></a>
+      <h4>🔵 <a href="./SEM-3/">Semester 3</a> <sub>TERM 3 · 26 CR</sub></h4>
+      <p><b>Term 3 (<code>P124-3-2026</code>):</b> Data Structures (<code>CAP2012</code>), Web Technologies (<code>CAP2010</code>), Operating Systems (<code>CAP213</code>), Java Programming (<code>CAP392</code>), Data Analytics &amp; AI (<code>CAP141</code>), Project Planning (<code>CAP105</code>), Soft Skills (<code>PES209</code>), Community Project (<code>GEN231</code>).</p>
+      <a href="./SEM-3/"><b>View SEM-3 →</b></a>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h4>🟣 <a href="./SEM-4/">Semester 4</a> <sub>PLANNED</sub></h4>
-      <p>Suggested focus: Java, Python, Software Engineering &amp; Computer Architecture.</p>
-      <a href="./SEM-4/"><b>View Roadmap →</b></a>
+      <h4>🟣 <a href="./SEM-4/">Semester 4</a> <sub>TERM 4 · 22 CR</sub></h4>
+      <p><b>Term 4 (<code>P124-4-2026</code>):</b> Software Engineering (<code>CAP314</code>), IKS for Intelligent Systems (<code>CAP138</code>), Next Gen Computing Project I (<code>CAP205</code>), Professional Communication (<code>PEL300</code>), Analytical Skills (<code>PEA204</code>), Generic Elective 1 &amp; Specialization Elective 1.</p>
+      <a href="./SEM-4/"><b>View SEM-4 →</b></a>
     </td>
     <td width="33%" valign="top">
-      <h4>🟣 <a href="./SEM-5/">Semester 5</a> <sub>PLANNED</sub></h4>
-      <p>Suggested focus: AI / ML Basics, Cloud Computing, Cyber Security &amp; Mobile Dev.</p>
-      <a href="./SEM-5/"><b>View Roadmap →</b></a>
+      <h4>🟣 <a href="./SEM-5/">Semester 5</a> <sub>TERM 5 · 22 / 20 CR</sub></h4>
+      <p><b>Course Work (<code>P124-5-2026</code> · 22 Cr):</b> GE-2, SEC-3, Specialization Electives 2 &amp; 3, Project II (<code>CAP305</code>), Summer Training Seminar (<code>CAP368</code>).<br /><b>Industrial Internship (<code>P124A-5-2026</code> · 20 Cr):</b> <code>CAP368</code> + Industry Co-op Project (<code>CAP449</code>).</p>
+      <a href="./SEM-5/"><b>View SEM-5 →</b></a>
     </td>
     <td width="33%" valign="top">
-      <h4>🩷 <a href="./SEM-6/">Semester 6</a> <sub>CAPSTONE</sub></h4>
-      <p>Suggested focus: Major Project, DevOps &amp; Git, Research Seminar &amp; Viva Prep.</p>
-      <a href="./SEM-6/"><b>View Roadmap →</b></a>
+      <h4>🩷 <a href="./SEM-6/">Semester 6</a> <sub>CAPSTONE · 16 CR</sub></h4>
+      <p><b>Course Work (<code>P124-6-2026</code> · 16 Cr):</b> Dept Elective 1 (<code>CAP353</code>/<code>CAP438</code>/<code>CAP470</code>), Specialization Elective 4, Capstone Project (<code>CAP463</code>).<br /><b>Industrial Internship (<code>P124A-6-2026</code> · 16 Cr):</b> Industrial Training (<code>CAP451</code>).</p>
+      <a href="./SEM-6/"><b>View SEM-6 →</b></a>
     </td>
   </tr>
 </table>
-
-> **Note:** `SEM-2` through `SEM-6` currently hold *suggested BCA placeholder roadmaps* — they'll be customized to match the exact official syllabus as each semester begins.
 
 <p align="center"><img src="./assets/divider-3d.svg" alt="" width="100%" /></p>
 
@@ -160,7 +177,8 @@ git pull origin main
 
 - **One folder per subject** inside each semester — easy to scale as more subjects are added.
 - **Consistent topic grouping** (`THEORY/`, `QUESTIONS/`, `PRACTICALS/`, `PYQs/`) whenever a subject has multiple resource types.
-- **No fixed snapshot bloat** — this root page stays clean and timeless regardless of how many new notes get uploaded.
+- **Official syllabus first** — every semester hub and roadmap card tracks the `P124::BCA` (2026–2029) curriculum.
+- **No notes for Programme Orientation (`CAP101M` / `CAP102M`)** — orientation courses have no exams or traditional theory (only CAs, hackathons, CVs, portfolios, and cross-subject projects), so no subject notes folder is created for them in any semester.
 
 ---
 

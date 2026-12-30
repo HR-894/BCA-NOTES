@@ -1,3 +1,25 @@
-# macOS Finder metadata
+# macOS
 .DS_Store
 **/.DS_Store
+
+# C / C++ compiled binaries & object files
+*.o
+*.obj
+*.out
+*.exe
+a.out
+
+# Java
+*.class
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Temp files
+*.tmp
+*.bak
+
+# Editor / IDE
+.vscode/
+.idea/

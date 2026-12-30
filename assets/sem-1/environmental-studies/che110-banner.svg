@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+  <title id="t">Environmental Studies (CHE110) — 3D Animated Banner</title>
+  <desc id="d">Animated 3D isometric banner for CHE110 Environmental Studies covering all 6 syllabus units.</desc>
+  <defs>
+    <clipPath id="cheClip"><rect width="1200" height="320" rx="26"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#021f17"/><stop offset="52%" stop-color="#064e3b"/><stop offset="100%" stop-color="#0b2838"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/><stop offset="38%" stop-color="#6ee7b7"/><stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g clip-path="url(#cheClip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <g clip-path="url(#cheClip)">
+      <line x1="600.0" y1="200.0" x2="-840.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="-680.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="-520.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="-360.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="-200.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="-40.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="120.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="280.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="440.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="600.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="760.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="920.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="1080.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="1240.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="1400.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="1560.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="1720.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="1880.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="600.0" y1="200.0" x2="2040.0" y2="330.0" stroke="#34d399" stroke-width="1" stroke-opacity="0.17"/>
+      <line x1="0" y1="200.0" x2="1200" y2="200.0" stroke="#34d399" stroke-width="1.1"><animate attributeName="y1" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="y2" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.00;0.04;0.09;0.13;0.18;0.20;0.20;0.20;0.20;0.20;0.20" dur="5.0s" begin="-0.00s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="200.0" x2="1200" y2="200.0" stroke="#34d399" stroke-width="1.1"><animate attributeName="y1" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-1.25s" repeatCount="indefinite"/><animate attributeName="y2" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-1.25s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.00;0.04;0.09;0.13;0.18;0.20;0.20;0.20;0.20;0.20;0.20" dur="5.0s" begin="-1.25s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="200.0" x2="1200" y2="200.0" stroke="#34d399" stroke-width="1.1"><animate attributeName="y1" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-2.50s" repeatCount="indefinite"/><animate attributeName="y2" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-2.50s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.00;0.04;0.09;0.13;0.18;0.20;0.20;0.20;0.20;0.20;0.20" dur="5.0s" begin="-2.50s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="200.0" x2="1200" y2="200.0" stroke="#34d399" stroke-width="1.1"><animate attributeName="y1" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-3.75s" repeatCount="indefinite"/><animate attributeName="y2" values="200.0;200.8;203.8;209.0;216.7;227.0;240.0;255.7;274.3;295.7;320.0" dur="5.0s" begin="-3.75s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values="0.00;0.04;0.09;0.13;0.18;0.20;0.20;0.20;0.20;0.20;0.20" dur="5.0s" begin="-3.75s" repeatCount="indefinite"/></line>
+      <line x1="0" y1="200.0" x2="1200" y2="200.0" stroke="#34d399" stroke-width="1.6" stroke-opacity="0.38"/>
+    </g>
+
+    <circle cx="202" cy="127" r="1.4" fill="#6ee7b7" opacity="0.6"><animate attributeName="opacity" values="0.18;0.92;0.18" dur="2.8s" begin="-0.00s" repeatCount="indefinite"/><animate attributeName="cy" values="127;120;127" dur="4.8s" begin="-0.00s" repeatCount="indefinite"/></circle>
+    <circle cx="1048" cy="65" r="1.8" fill="#d1fae5" opacity="0.6"><animate attributeName="opacity" values="0.18;0.92;0.18" dur="3.7s" begin="-0.67s" repeatCount="indefinite"/><animate attributeName="cy" values="65;58;65" dur="5.7s" begin="-0.67s" repeatCount="indefinite"/></circle>
+    <circle cx="406" cy="27" r="2.2" fill="#d1fae5" opacity="0.6"><animate attributeName="opacity" values="0.18;0.92;0.18" dur="4.6s" begin="-1.34s" repeatCount="indefinite"/><animate attributeName="cy" values="27;20;27" dur="6.6s" begin="-1.34s" repeatCount="indefinite"/></circle>
+    <circle cx="1092" cy="103" r="2.6" fill="#6ee7b7" opacity="0.6"><animate attributeName="opacity" values="0.18;0.92;0.18" dur="5.5s" begin="-2.01s" repeatCount="indefinite"/><animate attributeName="cy" values="103;96;103" dur="7.5s" begin="-2.01s" repeatCount="indefinite"/></circle>
+    <circle cx="944" cy="33" r="1.7" fill="#d1fae5" opacity="0.6"><animate attributeName="opacity" values="0.18;0.92;0.18" dur="2.8s" begin="-0.55s" repeatCount="indefinite"/><animate attributeName="cy" values="33;26;33" dur="4.8s" begin="-0.55s" repeatCount="indefinite"/></circle>
+    <circle cx="118" cy="89" r="2.2" fill="#6ee7b7" opacity="0.6"><animate attributeName="opacity" values="0.18;0.92;0.18" dur="5.5s" begin="-1.06s" repeatCount="indefinite"/><animate attributeName="cy" values="89;82;89" dur="7.5s" begin="-1.06s" repeatCount="indefinite"/></circle>
+
+    <!-- Orbital leaf / eco arcs -->
+    <g fill="none" stroke-opacity="0.32" stroke-width="2">
+      <path d="M90 120 Q200 50 310 120" stroke="#34d399"><animate attributeName="stroke-opacity" values="0.12;0.55;0.12" dur="3.2s" repeatCount="indefinite"/></path>
+      <path d="M890 120 Q1000 50 1110 120" stroke="#2dd4bf"><animate attributeName="stroke-opacity" values="0.12;0.55;0.12" dur="3.2s" begin="-1.6s" repeatCount="indefinite"/></path>
+    </g>
+
+    <g><rect x="382.0" y="34" width="436" height="30" rx="15.0" fill="#022c22" fill-opacity="0.86" stroke="#34d399" stroke-width="1.3"/><circle cx="400.0" cy="49.0" r="4.5" fill="#6ee7b7"><animate attributeName="r" values="4.2;6.0;4.2" dur="2s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0.45;1" dur="2s" repeatCount="indefinite"/></circle><text x="414.0" y="53.2" font-family="'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.0" fill="#d1fae5">SEM-1 · CHE110 · ENVIRONMENTAL STUDIES (2.0 CR)</text></g>
+    <g>
+      <text x="607.2" y="146.0" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="2.5" fill="#022c22">ENVIRONMENTAL STUDIES</text>
+      <text x="605.4" y="144.5" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="2.5" fill="#064e3b">ENVIRONMENTAL STUDIES</text>
+      <text x="603.6" y="143.0" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="2.5" fill="#047857">ENVIRONMENTAL STUDIES</text>
+      <text x="601.8" y="141.5" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="2.5" fill="#059669">ENVIRONMENTAL STUDIES</text>
+      <text x="600.0" y="140.0" text-anchor="middle" font-family="'Segoe UI', 'Inter', Arial, sans-serif" font-size="62" font-weight="900" letter-spacing="2.5" fill="url(#metal)" filter="url(#glow)">ENVIRONMENTAL STUDIES<animate attributeName="opacity" values="0.9;1;0.9" dur="3.4s" repeatCount="indefinite"/></text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <text x="600" y="176" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="1.0" fill="#d1fae5">
+      Ecosystems  ·  Natural Resources  ·  Biodiversity  ·  Pollution Control  ·  Sustainability
+    </text>
+
+    <path d="M140 218 L1040 218" stroke="#6ee7b7" stroke-width="2" stroke-dasharray="8 6" stroke-opacity="0.4">
+      <animate attributeName="stroke-dashoffset" values="0;-28" dur="2s" repeatCount="indefinite"/>
+    </path>
+
+    <!-- 6 Isometric Unit Cubes -->
+    <g opacity="1.0"><polygon points="107.1,216.0 140.0,235.0 140.0,259.0 107.1,240.0" fill="#059669" stroke="#a7f3d0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="140.0,235.0 172.9,216.0 172.9,240.0 140.0,259.0" fill="#065f46" stroke="#a7f3d0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="140.0,197.0 172.9,216.0 140.0,235.0 107.1,216.0" fill="#34d399" stroke="#a7f3d0" stroke-width="1.4" stroke-linejoin="round"/><text x="140" y="228" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#0f172a">U1</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="3.8s" begin="0.0s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+    <g><rect x="97.0" y="275.0" width="86" height="22" rx="11.0" fill="#042820" fill-opacity="0.92" stroke="#a7f3d0" stroke-width="1.1" stroke-opacity="0.8"/><text x="140.0" y="289.8" text-anchor="middle" font-family="'Segoe UI', monospace, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#f1f5f9">INTRO</text></g>
+
+    <g opacity="1.0"><polygon points="287.1,216.0 320.0,235.0 320.0,259.0 287.1,240.0" fill="#0d9488" stroke="#99f6e4" stroke-width="1.2" stroke-linejoin="round"/><polygon points="320.0,235.0 352.9,216.0 352.9,240.0 320.0,259.0" fill="#115e59" stroke="#99f6e4" stroke-width="1.2" stroke-linejoin="round"/><polygon points="320.0,197.0 352.9,216.0 320.0,235.0 287.1,216.0" fill="#2dd4bf" stroke="#99f6e4" stroke-width="1.4" stroke-linejoin="round"/><text x="320" y="228" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#0f172a">U2</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.05s" begin="-0.55s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+    <g><rect x="277.0" y="275.0" width="86" height="22" rx="11.0" fill="#042820" fill-opacity="0.92" stroke="#99f6e4" stroke-width="1.1" stroke-opacity="0.8"/><text x="320.0" y="289.8" text-anchor="middle" font-family="'Segoe UI', monospace, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#f1f5f9">ECOSYS</text></g>
+
+    <g opacity="1.0"><polygon points="467.1,216.0 500.0,235.0 500.0,259.0 467.1,240.0" fill="#0284c7" stroke="#bae6fd" stroke-width="1.2" stroke-linejoin="round"/><polygon points="500.0,235.0 532.9,216.0 532.9,240.0 500.0,259.0" fill="#075985" stroke="#bae6fd" stroke-width="1.2" stroke-linejoin="round"/><polygon points="500.0,197.0 532.9,216.0 500.0,235.0 467.1,216.0" fill="#38bdf8" stroke="#bae6fd" stroke-width="1.4" stroke-linejoin="round"/><text x="500" y="228" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#0f172a">U3</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.3s" begin="-1.1s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+    <g><rect x="457.0" y="275.0" width="86" height="22" rx="11.0" fill="#042820" fill-opacity="0.92" stroke="#bae6fd" stroke-width="1.1" stroke-opacity="0.8"/><text x="500.0" y="289.8" text-anchor="middle" font-family="'Segoe UI', monospace, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#f1f5f9">ENERGY</text></g>
+
+    <g opacity="1.0"><polygon points="647.1,216.0 680.0,235.0 680.0,259.0 647.1,240.0" fill="#65a30d" stroke="#d9f99d" stroke-width="1.2" stroke-linejoin="round"/><polygon points="680.0,235.0 712.9,216.0 712.9,240.0 680.0,259.0" fill="#3f6212" stroke="#d9f99d" stroke-width="1.2" stroke-linejoin="round"/><polygon points="680.0,197.0 712.9,216.0 680.0,235.0 647.1,216.0" fill="#a3e635" stroke="#d9f99d" stroke-width="1.4" stroke-linejoin="round"/><text x="680" y="228" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#0f172a">U4</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.55s" begin="-1.65s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+    <g><rect x="637.0" y="275.0" width="86" height="22" rx="11.0" fill="#042820" fill-opacity="0.92" stroke="#d9f99d" stroke-width="1.1" stroke-opacity="0.8"/><text x="680.0" y="289.8" text-anchor="middle" font-family="'Segoe UI', monospace, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#f1f5f9">BIODIV</text></g>
+
+    <g opacity="1.0"><polygon points="827.1,216.0 860.0,235.0 860.0,259.0 827.1,240.0" fill="#d97706" stroke="#fef3c7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="860.0,235.0 892.9,216.0 892.9,240.0 860.0,259.0" fill="#92400e" stroke="#fef3c7" stroke-width="1.2" stroke-linejoin="round"/><polygon points="860.0,197.0 892.9,216.0 860.0,235.0 827.1,216.0" fill="#fbbf24" stroke="#fef3c7" stroke-width="1.4" stroke-linejoin="round"/><text x="860" y="228" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#0f172a">U5</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.8s" begin="-2.2s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+    <g><rect x="817.0" y="275.0" width="86" height="22" rx="11.0" fill="#042820" fill-opacity="0.92" stroke="#fef3c7" stroke-width="1.1" stroke-opacity="0.8"/><text x="860.0" y="289.8" text-anchor="middle" font-family="'Segoe UI', monospace, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#f1f5f9">POLLUT</text></g>
+
+    <g opacity="1.0"><polygon points="1007.1,216.0 1040.0,235.0 1040.0,259.0 1007.1,240.0" fill="#059669" stroke="#a7f3d0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="1040.0,235.0 1072.9,216.0 1072.9,240.0 1040.0,259.0" fill="#065f46" stroke="#a7f3d0" stroke-width="1.2" stroke-linejoin="round"/><polygon points="1040.0,197.0 1072.9,216.0 1040.0,235.0 1007.1,216.0" fill="#34d399" stroke="#a7f3d0" stroke-width="1.4" stroke-linejoin="round"/><text x="1040" y="228" text-anchor="middle" font-family="Arial" font-size="13" font-weight="900" fill="#0f172a">U6</text><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="5.05s" begin="-2.75s" repeatCount="indefinite" calcMode="spline" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"/></g>
+    <g><rect x="997.0" y="275.0" width="86" height="22" rx="11.0" fill="#042820" fill-opacity="0.92" stroke="#a7f3d0" stroke-width="1.1" stroke-opacity="0.8"/><text x="1040.0" y="289.8" text-anchor="middle" font-family="'Segoe UI', monospace, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#f1f5f9">LAWS</text></g>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="26" fill="none" stroke="#34d399" stroke-opacity="0.34" stroke-width="1.5"/>
+</svg>

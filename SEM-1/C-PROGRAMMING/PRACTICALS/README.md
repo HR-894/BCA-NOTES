@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/readme-practical.svg" alt="C Programming Practicals animated 3D banner" width="100%" />
+<img src="../../../assets/sem-1/c-programming/readme-practical.svg" alt="C Programming Practicals animated 3D banner" width="100%" />
 
 **🏠 [BCA-NOTES](../../../README.md) / 📂 [SEM-1](../../README.md) / 💻 [C-PROGRAMMING](../README.md) / 🧪 PRACTICALS**
 

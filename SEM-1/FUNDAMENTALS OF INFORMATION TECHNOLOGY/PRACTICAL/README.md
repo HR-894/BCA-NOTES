@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/fit-practical.svg" alt="FIT Practicals Google Workspace animated 3D banner" width="100%" />
+<img src="../../../assets/sem-1/fundamentals-of-it/fit-practical.svg" alt="FIT Practicals Google Workspace animated 3D banner" width="100%" />
 
 **🏠 [BCA-NOTES](../../../README.md) / 📂 [SEM-1](../../README.md) / 🖥️ [FIT](../README.md) / 🧪 PRACTICAL**
 

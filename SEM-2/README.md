@@ -1,50 +1,69 @@
 <div align="center">
 
-<img src="../assets/sem-2-banner.svg" alt="Semester 2 animated 3D roadmap banner" width="100%" />
+<img src="../assets/sem-2/sem-2-banner.svg" alt="Semester 2 animated 3D roadmap banner" width="100%" />
 
 **🏠 [BCA-NOTES](../README.md) / 📂 SEM-2**
 
-# 📘 Semester 2 — Planned Study Hub
+# 📘 Semester 2 — Official Curriculum Hub
 
-> 🚧 **Status: Coming Soon** — Currently in **Semester 1**. Below is a *suggested placeholder roadmap* based on standard BCA curricula. Adjust subject names once your official SEM-2 syllabus is published.
+> 🚧 **Status: Upcoming Term** — Official **P124::BCA (2026–2029)** Term 2 curriculum (`P124-2-2026`). Create each course folder below as notes and labs are uploaded.
 
-[![Status](https://img.shields.io/badge/Status-Coming%20Soon-38BDF8?style=for-the-badge)](./)
-[![Stage](https://img.shields.io/badge/Focus-Core%20CS%20Foundations-0284C7?style=for-the-badge)](#suggested-subjects--what-to-put-here)
+[![Status](https://img.shields.io/badge/Status-Upcoming%20Term-38BDF8?style=for-the-badge)](./)
+[![Term](https://img.shields.io/badge/Term-P124--2--2026-0284C7?style=for-the-badge)](#official-courses-p124-2-2026)
+[![Credits](https://img.shields.io/badge/Credits-20.0%20(25%20hrs)-8B5CF6?style=for-the-badge)](#official-courses-p124-2-2026)
 
 </div>
 
 ---
 
-## 🎯 Suggested Subjects & What to Put Here
+## 📚 Official Courses (`P124-2-2026`)
 
-| Suggested Folder | Typical Topics to Upload | Recommended Subfolders |
-| :--- | :--- | :--- |
-| `DATA-STRUCTURES/` | Arrays, Linked Lists, Stacks, Queues, Trees, Graphs, Sorting & Searching | `THEORY/`, `PRACTICALS/`, `PROBLEMS/` |
-| `DBMS/` | ER Diagrams, Normalization (1NF–BCNF), SQL Queries, Joins, Transactions, Indexing | `THEORY/`, `SQL-LABS/`, `CHEATSHEET/` |
-| `WEB-TECHNOLOGIES/` | HTML5, CSS3, Responsive Design, JavaScript Basics, DOM Manipulation, Mini Sites | `NOTES/`, `DEMOS/`, `MINI-PROJECT/` |
-| `DISCRETE-MATHEMATICS/` | Logic, Sets, Relations, Functions, Combinatorics, Graph Theory, Recurrences | `UNIT-PDFS/`, `SOLVED-PROBLEMS/` |
-| `PYQs/` | Mid-term, End-term question papers & revision formula sheets | `MID-TERM/`, `END-TERM/` |
+| Code | Course Title | L-T-P | Credits | Contact Hrs | Type / Nature | Suggested Folder |
+| :--- | :--- | :---: | :---: | :---: | :---: | :--- |
+| `LE-1` | **Language Elective 1** *(choose 1 from basket)* | 3-1-0 | 3.0 | 4.0 | LE / LCS | `LANGUAGE-ELECTIVE-1/` |
+| `CAP1009` | **C++ Programming** | 3-0-2 | 4.0 | 5.0 | CR / DSE | `CPP-PROGRAMMING/` |
+| `CAP1010` | **Computer Networks** | 3-0-2 | 4.0 | 5.0 | CR / DSC | `COMPUTER-NETWORKS/` |
+| `CAP1011` | **Database Management System** | 3-0-2 | 4.0 | 5.0 | CR / DSC | `DBMS/` |
+| `CAP102M` | **Human Values and Program Orientation-II** | 2-0-0 | 2.0 | 2.0 | CR / DSC | *No notes folder (CAs, hackathons, CVs, portfolios & projects only; no exams)* |
+| `CAP263` | **Python Programming** | 2-0-2 | 3.0 | 4.0 | CR / DSC | `PYTHON-PROGRAMMING/` |
+| **TOTAL** | **6 Official Courses** | **16-1-8** | **20.0** | **25.0** | — | — |
+
+> **Note:** Official term credit total is rounded to **20.0** (unrounded sum: 21). Programme Orientation (`CAP102M`) has no exams or traditional theory notes in any semester—only CAs, hackathons, CVs, portfolios, and cross-subject projects.
 
 ---
 
-## 🧭 Suggested Progression
+## 🗂️ Language Elective 1 Basket
+
+| Course Code | Course Title | L-T-P | Credits | Contact Hrs |
+| :--- | :--- | :---: | :---: | :---: |
+| `FRN701` | Comprehensive French I | 3-1-0 | 3.0 | 4.0 |
+| `GER701` | Comprehensive German I | 3-1-0 | 3.0 | 4.0 |
+| `JAP701` | Comprehensive Japanese I | 3-1-0 | 3.0 | 4.0 |
+| `PEL203` | Intermediate Communication Skills | 2-2-0 | 4.0 | 4.0 |
+| `PEL204` | Upper Intermediate Communication Skills | 2-2-0 | 4.0 | 4.0 |
+| `PEL205` | Advanced Communication Skills | 2-2-0 | 4.0 | 4.0 |
+
+---
+
+## 🧭 Curriculum Progression
 
 ```mermaid
 flowchart LR
-    S1["SEM-1\nC Basics"] --> DSA["DATA-STRUCTURES\nProblem Solving"]
-    S1 --> WEB["WEB-TECHNOLOGIES\nFrontend Basics"]
-    DSA --> DBMS["DBMS\nSQL & Data Modeling"]
-    MATH["DISCRETE-MATHS\nLogic & Graphs"] --> DSA
+    S1["SEM-1\nCAP1008 C & CAP1007 FIT"] --> CPP["CAP1009\nC++ Programming"]
+    S1 --> PY["CAP263\nPython Programming"]
+    S1 --> CN["CAP1010\nComputer Networks"]
+    CPP --> DBMS["CAP1011\nDatabase Management System"]
+    LE["LE-1 Basket\nFRN/GER/JAP/PEL"] --> HV["CAP102M\nHuman Values & Orientation-II"]
 ```
 
 ---
 
 ## ✅ Pre-Upload Checklist
 
-- [ ] Confirm official Semester 2 subjects & course codes from your university
-- [ ] Copy the clean `THEORY/ + QUESTIONS/ + PRACTICALS/` pattern from [`SEM-1/C-PROGRAMMING/`](../SEM-1/C-PROGRAMMING/)
-- [ ] Keep lab manuals, SQL scripts, and mini web projects organized per subject
-- [ ] Add a `PYQs/` folder for previous-year exam papers
+- [ ] Copy the `THEORY/ + QUESTIONS/ + PRACTICALS/` layout from [`SEM-1/C-PROGRAMMING/`](../SEM-1/C-PROGRAMMING/) for `CAP1009` (C++) and `CAP263` (Python)
+- [ ] Add SQL lab scripts, ER diagrams, and normalization sheets under `DBMS/` (`CAP1011`)
+- [ ] Save subnetting practice sheets and packet-tracer topologies under `COMPUTER-NETWORKS/` (`CAP1010`)
+- [ ] Add a `PYQs/` folder for mid-term and end-term question papers
 
 ---
 

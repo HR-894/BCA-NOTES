@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="../assets/sem-1-banner.svg" alt="Semester 1 animated 3D banner" width="100%" />
+<img src="../assets/sem-1/sem-1-banner.svg" alt="Semester 1 animated 3D banner" width="100%" />
 
 **🏠 [BCA-NOTES](../README.md) / 📂 SEM-1**
 
 # 📘 Semester 1 — Study Hub
 
-**All uploaded theory notes, unit PDFs, practice questions, and lab practicals for BCA Semester 1.**
+**Official curriculum, study notes, unit PDFs, practice programs, and lab practicals for `P124-1-2026` (Term 1 · 20 Credits).**
 
 [![Status](https://img.shields.io/badge/Status-Active%20Semester-10B981?style=for-the-badge)](./)
-[![Subjects](https://img.shields.io/badge/Subjects-3%20Uploaded-38BDF8?style=for-the-badge)](#subjects-in-semester-1)
-[![PDFs](https://img.shields.io/badge/PDFs-24%20Files-8B5CF6?style=for-the-badge)](#subjects-in-semester-1)
-[![Code](https://img.shields.io/badge/C%20Programs-64%20Files-F59E0B?style=for-the-badge)](./C-PROGRAMMING/)
+[![Term](https://img.shields.io/badge/Term-P124--1--2026-0B6FAB?style=for-the-badge)](#subjects-in-semester-1)
+[![Credits](https://img.shields.io/badge/Credits-20.0%20(22%20hrs)-8B5CF6?style=for-the-badge)](#subjects-in-semester-1)
+[![Folders](https://img.shields.io/badge/Subjects-5%20Notes%20Folders%20Live-38BDF8?style=for-the-badge)](#subjects-in-semester-1)
 
 </div>
 
@@ -20,16 +20,20 @@
 ## 🎯 3D Visual Overview of Contents
 
 <div align="center">
-  <img src="../assets/sem-1-overview.svg" alt="Semester 1 isometric 3D 3-subject overview" width="100%" />
+  <img src="../assets/sem-1/sem-1-overview.svg" alt="Semester 1 isometric 3D 3-subject overview" width="100%" />
 </div>
 
-## 📚 Subjects in Semester 1
+## 📚 Subjects in Semester 1 (`P124-1-2026`)
 
-| Subject | Type | Contents | Direct Link |
-| :--- | :---: | :--- | :---: |
-| **[C-PROGRAMMING](./C-PROGRAMMING/)** | Core + Lab | 6 Markdown units, 6 unit PDFs, 50 practice `.c` programs, 14 practical `.c` programs, `C Practical.pdf` (**77 files**) | [Explore →](./C-PROGRAMMING/) |
-| **[FUNDAMENTALS OF INFORMATION TECHNOLOGY](./FUNDAMENTALS%20OF%20INFORMATION%20TECHNOLOGY/)** | Core IT (`CAP1007`) | 6 unit PDFs, combined U1–3 pack, Number System Conversions PDF, and 3 Google Workspace practical PDFs (**11 PDFs · 132 pp**) | [Explore →](./FUNDAMENTALS%20OF%20INFORMATION%20TECHNOLOGY/) |
-| **[COMMUNICATION-SKILLS-ESSENTIALS](./COMMUNICATION-SKILLS-ESSENTIALS/)** | Ability Enhancement (`PEL100`) | 6 complete unit PDFs covering self-awareness, communication process, grammar, discourse markers, small talk & digital presentations (**6 PDFs**) | [Explore →](./COMMUNICATION-SKILLS-ESSENTIALS/) |
+| Code | Subject | L-T-P | Credits | Type / Nature | Contents / Status | Direct Link |
+| :--- | :--- | :---: | :---: | :---: | :--- | :---: |
+| `CAP1007` | **[FUNDAMENTALS OF INFORMATION TECHNOLOGY](./FUNDAMENTALS%20OF%20INFORMATION%20TECHNOLOGY/)** | 3-0-2 | 4.0 | CR / DSC | 6 unit PDFs, combined U1–3 pack, Number System Conversions PDF & 3 Google Workspace practical PDFs (**11 PDFs · 132 pp**) | [Explore →](./FUNDAMENTALS%20OF%20INFORMATION%20TECHNOLOGY/) |
+| `CAP1008` | **[C PROGRAMMING](./C-PROGRAMMING/)** | 3-0-2 | 4.0 | CR / DSC | 6 Markdown units, 6 unit PDFs, 50 practice `.c` programs, 14 practical `.c` programs, `C Practical.pdf` (**77 files**) | [Explore →](./C-PROGRAMMING/) |
+| `CAP101M` | **PROGRAMME ORIENTATION-I** | 2-0-0 | 2.0 | CR / DSC | No notes folder *(no exams/theory — CAs, hackathons, CVs, portfolios & cross-subject projects only)* | *No Notes* |
+| `CHE110` | **[ENVIRONMENTAL STUDIES](./ENVIRONMENTAL%20STUDIES/)** | 2-0-0 | 2.0 | CR / DSC | Folder created for Environmental Studies notes & unit materials | [Explore →](./ENVIRONMENTAL%20STUDIES/) |
+| `MTH136` | **[DISCRETE STRUCTURES](./DISCRETE%20STRUCTURES/)** | 3-1-0 | 4.0 | CR / DSC | Folder created for Logic, Sets, Relations, Graph Theory & Combinatorics | [Explore →](./DISCRETE%20STRUCTURES/) |
+| `PEL100` | **[COMMUNICATION SKILLS ESSENTIALS](./COMMUNICATION-SKILLS-ESSENTIALS/)** | 2-2-0 | 4.0 | CR / DSC | 6 complete unit PDFs covering self-awareness, communication process, grammar, discourse markers, small talk & digital presentations (**6 PDFs**) | [Explore →](./COMMUNICATION-SKILLS-ESSENTIALS/) |
+| **TOTAL** | **6 Official Courses** | **15-3-4** | **20.0** | **22.0 Contact Hrs** | **All 5 note-bearing subject folders active** *(CAP101M: no notes)* | — |
 
 ---
 
@@ -37,34 +41,38 @@
 
 ```mermaid
 flowchart LR
-    S1["📘 SEM-1 Hub"] --> C["💻 C-PROGRAMMING"]
-    S1 --> F["🖥️ FUNDAMENTALS OF IT"]
-    S1 --> P["🗣️ Communication Skills"]
-    C --> CT["📖 THEORY\n6 MD + 6 PDF"]
-    C --> CQ["❓ QUESTIONS\n50 .c Programs"]
-    C --> CP["🧪 PRACTICALS\n14 .c + Lab PDF"]
-    F --> FT["📖 THEORY\n8 PDFs (92 pp)"]
-    F --> FP["🧪 PRACTICAL\n3 PDFs (40 pp)"]
-    P --> PU["📄 UNITS 1–6\n6 PDF Notes"]
+    S1["📘 SEM-1 Hub\nP124-1-2026 (20 Cr)"] --> FIT["🖥️ CAP1007\nFundamentals of IT"]
+    S1 --> CP["💻 CAP1008\nC Programming"]
+    S1 --> PO["🧭 CAP101M\nOrientation-I"]
+    S1 --> EVS["🌱 CHE110\nEnvironmental Studies"]
+    S1 --> DS["📐 MTH136\nDiscrete Structures"]
+    S1 --> CS["🗣️ PEL100\nCommunication Skills"]
+    CP --> CT["📖 THEORY\n6 MD + 6 PDF"]
+    CP --> CQ["❓ QUESTIONS\n50 .c Programs"]
+    CP --> CL["🧪 PRACTICALS\n14 .c + Lab PDF"]
+    FIT --> FT["📖 THEORY\n8 PDFs (92 pp)"]
+    FIT --> FP["🧪 PRACTICAL\n3 PDFs (40 pp)"]
+    CS --> PU["📄 UNITS 1–6\n6 PDF Notes"]
 ```
 
 ---
 
-## ➕ Checklist for Future SEM-1 Uploads
+## ➕ Checklist for SEM-1 Uploads
 
-If you have more Semester 1 subjects or files to add later, drop each into its own folder inside `SEM-1/`:
+Keep all Semester 1 materials organized by official course folder inside `SEM-1/`:
 
-- [x] `C-PROGRAMMING` (Theory + PDFs + Questions + Practicals)
-- [x] `FUNDAMENTALS OF INFORMATION TECHNOLOGY` (`CAP1007` — Theory + Conversions + Google Workspace Practicals)
-- [x] `COMMUNICATION-SKILLS-ESSENTIALS` (`PEL100` — Units 1–6 PDFs)
-- [ ] Mathematics / Basic Mathematics / Discrete Foundations *(if in your syllabus)*
-- [ ] Digital Electronics / Web Basics *(if in your syllabus)*
+- [x] `CAP1007` — `FUNDAMENTALS OF INFORMATION TECHNOLOGY` (Theory + Conversions + Google Workspace Practicals)
+- [x] `CAP1008` — `C-PROGRAMMING` (Theory + PDFs + Questions + Practicals)
+- [x] `CHE110` — `ENVIRONMENTAL STUDIES` (Folder added; upload unit PDFs & notes)
+- [x] `MTH136` — `DISCRETE STRUCTURES` (Folder added; upload unit PDFs & solved sets)
+- [x] `PEL100` — `COMMUNICATION-SKILLS-ESSENTIALS` (Units 1–6 PDFs)
+- [x] `CAP101M` — `PROGRAMME ORIENTATION-I` *(No notes folder in any semester — CA, hackathon, CV, portfolio & cross-subject project-based; no exams)*
 - [ ] Previous Year Question Papers (`PYQs/`) & Handwritten Revision Sheets
 
 ---
 
 <div align="center">
 
-⬅️ [Back to BCA-NOTES Home](../README.md) &nbsp;·&nbsp; Next: [SEM-2 Roadmap →](../SEM-2/)
+⬅️ [Back to BCA-NOTES Home](../README.md) &nbsp;·&nbsp; Next: [SEM-2 (`P124-2-2026`) →](../SEM-2/)
 
 </div>
