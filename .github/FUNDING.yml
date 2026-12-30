@@ -1,7 +1,7 @@
 # Supported funding platforms for the GitHub Sponsor button.
-# Razorpay.me is listed first (recommended for India / UPI).
+# Razorpay.me is listed first (recommended for India / UPI), followed by PayPal & Buy Me a Coffee.
 
-custom: ["https://razorpay.me/@hr894"]
+custom: ["https://razorpay.me/@hr894", "https://paypal.me/hr894"]
 buy_me_a_coffee: hr894
 github: [HR-894]
 

@@ -209,8 +209,10 @@ GitHub's built-in web PDF viewer has a **~20–25 MB / render-timeout limit** fo
       <a href="https://razorpay.me/@hr894"><img src="https://img.shields.io/badge/Razorpay%20%2F%20UPI-Support%20Now-0284C7?style=for-the-badge&logo=razorpay&logoColor=white" alt="Support via Razorpay / UPI" /></a>
     </td>
     <td align="center" width="50%">
-      <h4>🌍 Support via Buy Me a Coffee <sub>GLOBAL</sub></h4>
-      <p>Best option for international supporters paying in USD by card.</p>
+      <h4>🌍 Support Globally <sub>PAYPAL &amp; BMC</sub></h4>
+      <p>Best option for international supporters paying via PayPal or card.</p>
+      <a href="https://paypal.me/hr894"><img src="https://img.shields.io/badge/PayPal-paypal.me%2Fhr894-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Support via PayPal" /></a>
+      &nbsp;
       <a href="https://buymeacoffee.com/hr894"><img src="https://img.shields.io/badge/Buy%20Me%20a%20Coffee-Support-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Support via Buy Me a Coffee" /></a>
     </td>
   </tr>
