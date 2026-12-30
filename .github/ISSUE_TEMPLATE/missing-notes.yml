@@ -1,0 +1,32 @@
+name: "📚 Request Missing Notes / PYQs"
+description: Request notes, practicals, or previous-year papers for any BCA subject.
+title: "[Request]: "
+labels: ["enhancement", "notes-request"]
+body:
+  - type: dropdown
+    id: semester
+    attributes:
+      label: Semester
+      options:
+        - SEM-1
+        - SEM-2
+        - SEM-3
+        - SEM-4
+        - SEM-5
+        - SEM-6
+    validations:
+      required: true
+  - type: input
+    id: subject
+    attributes:
+      label: Subject Name & Course Code
+      placeholder: "e.g., Discrete Structures (MTH136)"
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What do you need?
+      placeholder: "Unit number, practical program, or PYQ year..."
+    validations:
+      required: true

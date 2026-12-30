@@ -1,0 +1,19 @@
+name: "🐛 Report Broken Link / Typo / Code Bug"
+description: Report a broken file link, syllabus typo, or issue in a lab program.
+title: "[Fix]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: File or Folder Path
+      placeholder: "e.g., SEM-1/C-PROGRAMMING/PRACTICALS/ or README.md"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What is wrong?
+      placeholder: "Describe the broken link, typo, or compiler error..."
+    validations:
+      required: true
