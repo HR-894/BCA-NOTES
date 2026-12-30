@@ -171,6 +171,17 @@ git pull origin main
 
 </details>
 
+<details>
+<summary><b>📄 PDF shows "Unable to render code block" on GitHub?</b></summary>
+
+GitHub's built-in web PDF viewer has a **~20–25 MB / render-timeout limit** for large or image-heavy PDFs. The file itself is **not broken** — GitHub just skips the inline preview.
+
+- **Download directly:** Click the **Download raw file** (`⬇️`) icon at the top-right of the file header on GitHub (or **Raw**) and open it in your device's PDF reader.
+- **Browse offline:** Clone the repo (`git clone https://github.com/HR-894/BCA-NOTES.git`) to open all PDFs, notes, and `.c` files locally with zero preview limits.
+- **Mobile tip:** If Mermaid flowcharts or 3D SVG banners look narrow on a phone screen, rotate to **landscape** or enable **Desktop site** in your browser.
+
+</details>
+
 <p align="center"><img src="./assets/divider-3d.svg" alt="" width="100%" /></p>
 
 ## ✨ Keeping This Repo Clean
