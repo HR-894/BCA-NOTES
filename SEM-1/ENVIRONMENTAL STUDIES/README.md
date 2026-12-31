@@ -6,9 +6,10 @@
 
 # 🌱 Environmental Studies (`CHE110`)
 
-**Complete official Unit I–VI syllabus & study roadmap for `CHE110`: Environmental Studies.**
+**Complete official Unit I–VI syllabus & unit-wise study PDFs for `CHE110`: Environmental Studies.**
 
 [![Course Code](https://img.shields.io/badge/Course-CHE110-10B981?style=for-the-badge)](#syllabus-overview)
+[![Notes](https://img.shields.io/badge/Notes-6%20Unit%20PDFs-22C55E?style=for-the-badge)](#unit-pdfs)
 [![Units](https://img.shields.io/badge/Syllabus-6%20Units-38BDF8?style=for-the-badge)](#unit-wise-syllabus)
 [![Focus](https://img.shields.io/badge/Focus-Sustainability%20%26%20Ecology-22C55E?style=for-the-badge)](#unit-wise-syllabus)
 
@@ -26,6 +27,22 @@ flowchart LR
     U4 --> U5["Unit V\nDisaster Management"]
     U5 --> U6["Unit VI\nCommunities & Laws"]
 ```
+
+<p align="center"><img src="../../assets/divider-3d.svg" alt="" width="100%" /></p>
+
+<a id="unit-pdfs"></a>
+## 📄 Unit PDFs (Notes)
+
+| Unit | File | Topic | Open |
+| :---: | :--- | :--- | :---: |
+| **I** | `UNIT 1.pdf` | Introduction and Sustainable Development | [Open →](./UNIT%201.pdf) |
+| **II** | `UNIT 2.pdf` | Natural Resources and Ecosystem | [Open →](./UNIT%202.pdf) |
+| **III** | `UNIT 3.pdf` | Biodiversity and Conservation | [Open →](./UNIT%203.pdf) |
+| **IV** | `UNIT 4.pdf` | Environmental Pollution | [Open →](./UNIT%204.pdf) |
+| **V** | `UNIT 5.pdf` | Disaster Management | [Open →](./UNIT%205.pdf) |
+| **VI** | `UNIT 6.pdf` | Human Communities and Environment | [Open →](./UNIT%206.pdf) |
+
+> **Tip:** All 6 PDFs are compressed for fast cloning and GitHub browsing. If a larger PDF (`UNIT 2.pdf` / `UNIT 4.pdf`) shows *"Unable to render code block"* on GitHub, click **Download raw file** (`⬇️`) or clone the repo locally.
 
 <p align="center"><img src="../../assets/divider-3d.svg" alt="" width="100%" /></p>
 

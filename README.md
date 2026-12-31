@@ -9,7 +9,8 @@
 
 <br />
 
-[![Current Semester](https://img.shields.io/badge/Current-SEM--1%20(LIVE)-10B981?style=for-the-badge)](./SEM-1/)
+[![SEM-1](https://img.shields.io/badge/SEM--1-Completed-10B981?style=for-the-badge)](./SEM-1/)
+[![Next](https://img.shields.io/badge/SEM--2-Starts%2018%20Jan%202027-0284C7?style=for-the-badge)](./SEM-2/)
 [![Program](https://img.shields.io/badge/Program-P124%3A%3ABCA%20(2026--2029)-38BDF8?style=for-the-badge)](#semester-roadmap)
 [![Credits](https://img.shields.io/badge/Credits-124%20%2F%20126%20(6%20Semesters)-6366F1?style=for-the-badge)](./BCA%20syllabus%202026%20to%202029.pdf)
 [![Last Commit](https://img.shields.io/github/last-commit/HR-894/BCA-NOTES?style=for-the-badge&color=8B5CF6&label=Updated)](https://github.com/HR-894/BCA-NOTES/commits/main)
@@ -46,7 +47,7 @@
 
 <p align="center"><img src="./assets/divider-3d.svg" alt="" width="100%" /></p>
 
-## 🟢 Currently Active — Semester 1 (`Term 1 · P124-1-2026 · 20 Credits`)
+## ✅ Completed — Semester 1 (`Term 1 · P124-1-2026 · 20 Credits`)
 
 <div align="center">
   <img src="./assets/sem-1/sem-1-overview.svg" alt="Semester 1 — 5-Subject 3D Overview" width="100%" />
@@ -54,7 +55,7 @@
 
 <br />
 
-> **Actively updating!** Notes, practicals, and course PDFs for all 5 exam-based subjects are maintained in [**`SEM-1/`**](./SEM-1/). **Programme Orientation-I (`CAP101M`, 2.0 Credits)** has no exams or traditional theory learning (CA, hackathon, CV, portfolio &amp; project-only), so it has no notes folder.
+> **SEM-1 is complete!** Notes, unit PDFs, and practicals for all 5 exam-based subjects are uploaded in [**`SEM-1/`**](./SEM-1/). **Semester 2 (`P124-2-2026`) starts on 18 January 2027** — [**preview the SEM-2 hub →**](./SEM-2/). **Programme Orientation-I (`CAP101M`, 2.0 Credits)** has no exams or traditional theory learning (CA, hackathon, CV, portfolio &amp; project-only), so it has no notes folder.
 
 | Course Code | Course Title | Credits | Folder |
 | :---: | :--- | :---: | :--- |
@@ -81,12 +82,12 @@
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h4>🟢 <a href="./SEM-1/">Semester 1</a> <sub>LIVE · 20 CR</sub></h4>
+      <h4>🟢 <a href="./SEM-1/">Semester 1</a> <sub>COMPLETED · 20 CR</sub></h4>
       <p><b>Term 1 (<code>P124-1-2026</code>):</b> C Programming (<code>CAP1008</code>), Fundamentals of IT (<code>CAP1007</code>), Discrete Structures (<code>MTH136</code>), Environmental Studies (<code>CHE110</code>), Communication Skills Essentials (<code>PEL100</code>); Programme Orientation-I (<code>CAP101M</code> — CA/portfolio-only, no notes).</p>
       <a href="./SEM-1/"><b>Explore SEM-1 →</b></a>
     </td>
     <td width="33%" valign="top">
-      <h4>🔵 <a href="./SEM-2/">Semester 2</a> <sub>TERM 2 · 20 CR</sub></h4>
+      <h4>🔵 <a href="./SEM-2/">Semester 2</a> <sub>18 JAN 2027 · 20 CR</sub></h4>
       <p><b>Term 2 (<code>P124-2-2026</code>):</b> C++ Programming (<code>CAP1009</code>), Computer Networks (<code>CAP1010</code>), DBMS (<code>CAP1011</code>), Python Programming (<code>CAP263</code>), Language Elective 1 basket; Human Values &amp; Program Orientation-II (<code>CAP102M</code> — CA/portfolio-only, no notes).</p>
       <a href="./SEM-2/"><b>View SEM-2 →</b></a>
     </td>
@@ -163,7 +164,7 @@ On Windows, run `program.exe` or open the file in **Code::Blocks** and press **F
 <details>
 <summary><b>🔄 Keep your local copy up to date</b></summary>
 
-Because new notes and subjects are regularly pushed to `SEM-1`, pull updates anytime with:
+Because new notes and subjects will be pushed once **SEM-2 starts (18 Jan 2027)**, pull updates anytime with:
 
 ```bash
 git pull origin main

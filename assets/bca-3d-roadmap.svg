@@ -81,7 +81,7 @@
     <g text-anchor="middle">
       <rect x="40" y="294" width="170" height="22" rx="11" fill="#0f172a" fill-opacity="0.88" stroke="#a7f3d0" stroke-opacity="0.6" stroke-width="1"/>
       <text x="125" y="309" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#f1f5f9">C · FIT · Discrete · EVS · PEL</text>
-      <text x="125" y="335" font-family="monospace" font-size="10.5" font-weight="700" letter-spacing="1.0" fill="#34d399">LIVE · 20 CR</text>
+      <text x="125" y="335" font-family="monospace" font-size="10.5" font-weight="700" letter-spacing="1.0" fill="#34d399">DONE · 20 CR</text>
     </g>
 
     <!-- SEM-2 -->
@@ -97,7 +97,7 @@
     <g text-anchor="middle">
       <rect x="235" y="294" width="160" height="22" rx="11" fill="#0f172a" fill-opacity="0.88" stroke="#bae6fd" stroke-opacity="0.6" stroke-width="1"/>
       <text x="315" y="309" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" fill="#f1f5f9">C++ · CN · DBMS · Python</text>
-      <text x="315" y="335" font-family="monospace" font-size="10.5" font-weight="700" letter-spacing="1.0" fill="#38bdf8">TERM 2 · 20 CR</text>
+      <text x="315" y="335" font-family="monospace" font-size="10.5" font-weight="700" letter-spacing="1.0" fill="#38bdf8">18 JAN 2027 · 20 CR</text>
     </g>
 
     <!-- SEM-3 -->

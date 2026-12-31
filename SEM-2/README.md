@@ -6,9 +6,9 @@
 
 # 📘 Semester 2 — Official Curriculum Hub
 
-> 🚧 **Status: Upcoming Term** — Official **P124::BCA (2026–2029)** Term 2 curriculum (`P124-2-2026`). Create each course folder below as notes and labs are uploaded.
+> 🗓️ **Status: Starts 18 January 2027** — Official **P124::BCA (2026–2029)** Term 2 curriculum (`P124-2-2026`). Notes and lab folders will be uploaded once classes begin.
 
-[![Status](https://img.shields.io/badge/Status-Upcoming%20Term-38BDF8?style=for-the-badge)](./)
+[![Status](https://img.shields.io/badge/Status-Starts%2018%20Jan%202027-38BDF8?style=for-the-badge)](./)
 [![Term](https://img.shields.io/badge/Term-P124--2--2026-0284C7?style=for-the-badge)](#official-courses-p124-2-2026)
 [![Credits](https://img.shields.io/badge/Credits-20.0%20(25%20hrs)-8B5CF6?style=for-the-badge)](#official-courses-p124-2-2026)
 
@@ -69,6 +69,6 @@ flowchart LR
 
 <div align="center">
 
-⬅️ [← SEM-1 (Live)](../SEM-1/) &nbsp;·&nbsp; [Home](../README.md) &nbsp;·&nbsp; [SEM-3 →](../SEM-3/)
+⬅️ [← SEM-1 (Completed)](../SEM-1/) &nbsp;·&nbsp; [Home](../README.md) &nbsp;·&nbsp; [SEM-3 →](../SEM-3/)
 
 </div>

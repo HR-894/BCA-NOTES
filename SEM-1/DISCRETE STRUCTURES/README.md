@@ -6,9 +6,10 @@
 
 # 🧮 Discrete Structures (`MTH136`)
 
-**Complete official Unit I–VI syllabus & study roadmap for `MTH136`: Discrete Structures.**
+**Complete official Unit I–VI syllabus & unit-wise study PDFs for `MTH136`: Discrete Structures.**
 
 [![Course Code](https://img.shields.io/badge/Course-MTH136-8B5CF6?style=for-the-badge)](#syllabus-overview)
+[![Notes](https://img.shields.io/badge/Notes-6%20Unit%20PDFs-10B981?style=for-the-badge)](#unit-pdfs)
 [![Units](https://img.shields.io/badge/Syllabus-6%20Units-38BDF8?style=for-the-badge)](#unit-wise-syllabus)
 [![Focus](https://img.shields.io/badge/Focus-Logic%20%C2%B7%20Graphs%20%C2%B7%20Trees-EC4899?style=for-the-badge)](#unit-wise-syllabus)
 
@@ -26,6 +27,22 @@ flowchart LR
     U4 --> U5["Unit V\nGraph Theory-II"]
     U5 --> U6["Unit VI\nShortest Paths & Trees"]
 ```
+
+<p align="center"><img src="../../assets/divider-3d.svg" alt="" width="100%" /></p>
+
+<a id="unit-pdfs"></a>
+## 📄 Unit PDFs (Notes)
+
+| Unit | File | Topic | Open |
+| :---: | :--- | :--- | :---: |
+| **I** | `UNIT 1.pdf` | Set Theory, Relation and Function | [Open →](./UNIT%201.pdf) |
+| **II** | `UNIT 2.pdf` | Logic Calculus | [Open →](./UNIT%202.pdf) |
+| **III** | `UNIT 3.pdf` | Logic Gates and Recurrence Relations | [Open →](./UNIT%203.pdf) |
+| **IV** | `UNIT 4.pdf` | Graph Theory-I | [Open →](./UNIT%204.pdf) |
+| **V** | `UNIT 5.pdf` | Graph Theory-II | [Open →](./UNIT%205.pdf) |
+| **VI** | `UNIT 6.pdf` | Shortest Paths & Trees | [Open →](./UNIT%206.pdf) |
+
+> **Tip:** All 6 PDFs are compressed for fast cloning and GitHub browsing. If a PDF preview ever fails on GitHub, click **Download raw file** (`⬇️`) or clone the repo locally.
 
 <p align="center"><img src="../../assets/divider-3d.svg" alt="" width="100%" /></p>
 
