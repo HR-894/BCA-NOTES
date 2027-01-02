@@ -19,7 +19,7 @@
 
 <br />
 
-[**🚀 Jump to SEM-1**](./SEM-1/) &nbsp;·&nbsp; [**📄 Official Syllabus PDF**](./BCA%20syllabus%202026%20to%202029.pdf) &nbsp;·&nbsp; [**🗺️ 3D Roadmap**](#semester-roadmap) &nbsp;·&nbsp; [**📖 What's Inside**](#what-youll-find-here) &nbsp;·&nbsp; [**⚡ Quick Start**](#quick-start)
+[**🚀 Jump to SEM-1**](./SEM-1/) &nbsp;·&nbsp; [**☁️ SEM-1 Class PDFs (Drive)**](https://drive.google.com/drive/folders/1KeI3Ggl8TWLctdNhOyWg_Sc6XtEzt7B3?usp=sharing) &nbsp;·&nbsp; [**📄 Official Syllabus PDF**](./BCA%20syllabus%202026%20to%202029.pdf) &nbsp;·&nbsp; [**🗺️ 3D Roadmap**](#semester-roadmap) &nbsp;·&nbsp; [**📖 What's Inside**](#what-youll-find-here) &nbsp;·&nbsp; [**⚡ Quick Start**](#quick-start)
 
 </div>
 
@@ -55,7 +55,7 @@
 
 <br />
 
-> **SEM-1 is complete!** Notes, unit PDFs, and practicals for all 5 exam-based subjects are uploaded in [**`SEM-1/`**](./SEM-1/). **Semester 2 (`P124-2-2026`) starts on 18 January 2027** — [**preview the SEM-2 hub →**](./SEM-2/). **Programme Orientation-I (`CAP101M`, 2.0 Credits)** has no exams or traditional theory learning (CA, hackathon, CV, portfolio &amp; project-only), so it has no notes folder.
+> **SEM-1 is complete!** Notes, unit PDFs, and practicals for all 5 exam-based subjects are uploaded in [**`SEM-1/`**](./SEM-1/), and all class PDFs are also mirrored in the [**☁️ SEM-1 Full Class PDFs (Google Drive)**](https://drive.google.com/drive/folders/1KeI3Ggl8TWLctdNhOyWg_Sc6XtEzt7B3?usp=sharing). **Semester 2 (`P124-2-2026`) starts on 18 January 2027** — [**preview the SEM-2 hub →**](./SEM-2/). **Programme Orientation-I (`CAP101M`, 2.0 Credits)** has no exams or traditional theory learning (CA, hackathon, CV, portfolio &amp; project-only), so it has no notes folder.
 
 | Course Code | Course Title | Credits | Folder |
 | :---: | :--- | :---: | :--- |
@@ -178,6 +178,7 @@ git pull origin main
 GitHub's built-in web PDF viewer has a **~20–25 MB / render-timeout limit** for large or image-heavy PDFs. The file itself is **not broken** — GitHub just skips the inline preview.
 
 - **Download directly:** Click the **Download raw file** (`⬇️`) icon at the top-right of the file header on GitHub (or **Raw**) and open it in your device's PDF reader.
+- **View on Google Drive:** Open the [**SEM-1 Full Class PDFs (Google Drive)**](https://drive.google.com/drive/folders/1KeI3Ggl8TWLctdNhOyWg_Sc6XtEzt7B3?usp=sharing) folder to view any SEM-1 PDF directly in your browser.
 - **Browse offline:** Clone the repo (`git clone https://github.com/HR-894/BCA-NOTES.git`) to open all PDFs, notes, and `.c` files locally with zero preview limits.
 - **Mobile tip:** If Mermaid flowcharts or 3D SVG banners look narrow on a phone screen, rotate to **landscape** or enable **Desktop site** in your browser.
 

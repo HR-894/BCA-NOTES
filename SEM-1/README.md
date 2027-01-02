@@ -12,6 +12,7 @@
 [![Term](https://img.shields.io/badge/Term-P124--1--2026-0B6FAB?style=for-the-badge)](#subjects-in-semester-1)
 [![Credits](https://img.shields.io/badge/Credits-20.0%20(22%20hrs)-8B5CF6?style=for-the-badge)](#subjects-in-semester-1)
 [![Folders](https://img.shields.io/badge/Subjects-5%20Notes%20Folders%20Complete-38BDF8?style=for-the-badge)](#subjects-in-semester-1)
+[![Class PDFs](https://img.shields.io/badge/Google%20Drive-Full%20SEM--1%20Class%20PDFs-4285F4?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1KeI3Ggl8TWLctdNhOyWg_Sc6XtEzt7B3?usp=sharing)
 
 </div>
 
@@ -22,6 +23,10 @@
 <div align="center">
   <img src="../assets/sem-1/sem-1-overview.svg" alt="Semester 1 isometric 3D 5-subject overview" width="100%" />
 </div>
+
+<br />
+
+> ☁️ **Full Semester 1 Class PDFs (Google Drive):** Need all SEM-1 class PDFs in one place (or want instant browser viewing for large files)? [**Open the SEM-1 Google Drive Folder →**](https://drive.google.com/drive/folders/1KeI3Ggl8TWLctdNhOyWg_Sc6XtEzt7B3?usp=sharing)
 
 ## 📚 Subjects in Semester 1 (`P124-1-2026`)
 
@@ -67,6 +72,7 @@ Keep all Semester 1 materials organized by official course folder inside `SEM-1/
 - [x] `MTH136` — `DISCRETE STRUCTURES` (Units 1–6 PDFs)
 - [x] `PEL100` — `COMMUNICATION-SKILLS-ESSENTIALS` (Units 1–6 PDFs)
 - [x] `CAP101M` — `PROGRAMME ORIENTATION-I` *(No notes folder in any semester — CA, hackathon, CV, portfolio & cross-subject project-based; no exams)*
+- [x] `Google Drive` — [**Full SEM-1 Class PDFs Folder**](https://drive.google.com/drive/folders/1KeI3Ggl8TWLctdNhOyWg_Sc6XtEzt7B3?usp=sharing)
 - [ ] Previous Year Question Papers (`PYQs/`) & Handwritten Revision Sheets *(optional future additions)*
 
 ---
